@@ -1,0 +1,376 @@
+{
+  "teams": [
+    {
+      "id": "bc8918c953d44fe5b0afcad6f53404f6",
+      "name": "River Plate",
+      "jugadores": [
+        {
+          "nombre": "Armani",
+          "numero": 1,
+          "rol": "titular"
+        },
+        {
+          "nombre": "Herrera",
+          "numero": 2,
+          "rol": "titular"
+        },
+        {
+          "nombre": "Paulo Díaz",
+          "numero": 3,
+          "rol": "titular"
+        },
+        {
+          "nombre": "Enzo Díaz",
+          "numero": 4,
+          "rol": "titular"
+        },
+        {
+          "nombre": "Casco",
+          "numero": 5,
+          "rol": "titular"
+        },
+        {
+          "nombre": "Aliendro",
+          "numero": 6,
+          "rol": "titular"
+        },
+        {
+          "nombre": "Enzo Pérez",
+          "numero": 7,
+          "rol": "titular"
+        },
+        {
+          "nombre": "Nacho Fernández",
+          "numero": 8,
+          "rol": "titular"
+        },
+        {
+          "nombre": "Barco",
+          "numero": 9,
+          "rol": "titular"
+        },
+        {
+          "nombre": "Borja",
+          "numero": 10,
+          "rol": "titular"
+        },
+        {
+          "nombre": "Colidio",
+          "numero": 11,
+          "rol": "titular"
+        },
+        {
+          "nombre": "Lanzini",
+          "numero": 12,
+          "rol": "suplente"
+        },
+        {
+          "nombre": "Rondón",
+          "numero": 13,
+          "rol": "suplente"
+        },
+        {
+          "nombre": "Echeverri",
+          "numero": 14,
+          "rol": "suplente"
+        }
+      ]
+    },
+    {
+      "id": "e7ec6fb0fa9f4a0590ff52b1d9d442a8",
+      "name": "Boca Juniors",
+      "jugadores": [
+        {
+          "nombre": "Sergio Romero",
+          "numero": 1,
+          "rol": "titular"
+        },
+        {
+          "nombre": "Luis Advíncula",
+          "numero": 2,
+          "rol": "titular"
+        },
+        {
+          "nombre": "Nicolás Figal",
+          "numero": 3,
+          "rol": "titular"
+        },
+        {
+          "nombre": "Marcos Rojo",
+          "numero": 4,
+          "rol": "titular"
+        },
+        {
+          "nombre": "Frank Fabra",
+          "numero": 5,
+          "rol": "titular"
+        },
+        {
+          "nombre": "Cristian Medina",
+          "numero": 6,
+          "rol": "titular"
+        },
+        {
+          "nombre": "Ezequiel Fernández",
+          "numero": 7,
+          "rol": "titular"
+        },
+        {
+          "nombre": "Kevin Zenón",
+          "numero": 8,
+          "rol": "titular"
+        },
+        {
+          "nombre": "Equi Fernández",
+          "numero": 9,
+          "rol": "titular"
+        },
+        {
+          "nombre": "Edinson Cavani",
+          "numero": 10,
+          "rol": "titular"
+        },
+        {
+          "nombre": "Miguel Merentiel",
+          "numero": 11,
+          "rol": "titular"
+        },
+        {
+          "nombre": "Jorman Campuzano",
+          "numero": 12,
+          "rol": "suplente"
+        },
+        {
+          "nombre": "Luca Langoni",
+          "numero": 13,
+          "rol": "suplente"
+        },
+        {
+          "nombre": "Norberto Briasco",
+          "numero": 14,
+          "rol": "suplente"
+        }
+      ]
+    },
+    {
+      "id": "bbd95bf1f0154f36895499bcf7de00d6",
+      "name": "Racing Club",
+      "jugadores": [
+        {
+          "nombre": "Gabriel Arias",
+          "numero": 1,
+          "rol": "titular"
+        },
+        {
+          "nombre": "Gastón Martirena",
+          "numero": 2,
+          "rol": "titular"
+        },
+        {
+          "nombre": "Nazareno Colombo",
+          "numero": 3,
+          "rol": "titular"
+        },
+        {
+          "nombre": "Gabriel Rojas",
+          "numero": 4,
+          "rol": "titular"
+        },
+        {
+          "nombre": "Agustín García Basso",
+          "numero": 5,
+          "rol": "titular"
+        },
+        {
+          "nombre": "Juan Nardoni",
+          "numero": 6,
+          "rol": "titular"
+        },
+        {
+          "nombre": "Aníbal Moreno",
+          "numero": 7,
+          "rol": "titular"
+        },
+        {
+          "nombre": "Baltasar Rodríguez",
+          "numero": 8,
+          "rol": "titular"
+        },
+        {
+          "nombre": "Roger Martínez",
+          "numero": 9,
+          "rol": "titular"
+        },
+        {
+          "nombre": "Johan Carbonero",
+          "numero": 10,
+          "rol": "titular"
+        },
+        {
+          "nombre": "Maximiliano Romero",
+          "numero": 11,
+          "rol": "titular"
+        },
+        {
+          "nombre": "Emiliano Vecchio",
+          "numero": 12,
+          "rol": "suplente"
+        },
+        {
+          "nombre": "Jonathan Gómez",
+          "numero": 13,
+          "rol": "suplente"
+        },
+        {
+          "nombre": "Tomás Chancalay",
+          "numero": 14,
+          "rol": "suplente"
+        }
+      ]
+    },
+    {
+      "id": "388420ef9fc2469d9eb19692e77849c2",
+      "name": "Estudiantes de la Plata",
+      "jugadores": [
+        {
+          "nombre": "Matías Mansilla",
+          "numero": 1,
+          "rol": "titular"
+        },
+        {
+          "nombre": "Eros Mancuso",
+          "numero": 2,
+          "rol": "titular"
+        },
+        {
+          "nombre": "Zaid Romero",
+          "numero": 3,
+          "rol": "titular"
+        },
+        {
+          "nombre": "Federico Fernández",
+          "numero": 4,
+          "rol": "titular"
+        },
+        {
+          "nombre": "Gastón Benedetti",
+          "numero": 5,
+          "rol": "titular"
+        },
+        {
+          "nombre": "Enzo Pérez",
+          "numero": 6,
+          "rol": "titular"
+        },
+        {
+          "nombre": "Fernando Zuqui",
+          "numero": 7,
+          "rol": "titular"
+        },
+        {
+          "nombre": "José Sosa",
+          "numero": 8,
+          "rol": "titular"
+        },
+        {
+          "nombre": "Javier Altamirano",
+          "numero": 9,
+          "rol": "titular"
+        },
+        {
+          "nombre": "Guido Carrillo",
+          "numero": 10,
+          "rol": "titular"
+        },
+        {
+          "nombre": "Javier Correa",
+          "numero": 11,
+          "rol": "titular"
+        },
+        {
+          "nombre": "Lucas Blondel",
+          "numero": 12,
+          "rol": "suplente"
+        },
+        {
+          "nombre": "Esteban Valdez",
+          "numero": 13,
+          "rol": "suplente"
+        },
+        {
+          "nombre": "Sebastian Verde",
+          "numero": 14,
+          "rol": "suplente"
+        }
+      ]
+    }
+  ],
+  "matches": [
+    {
+      "id": "8f7ec95af6c34f5cb67cce83bd4ffbe3",
+      "home": "bc8918c953d44fe5b0afcad6f53404f6",
+      "away": "388420ef9fc2469d9eb19692e77849c2",
+      "home_name": "River Plate",
+      "away_name": "Estudiantes de la Plata",
+      "round": 1,
+      "home_goals": 2,
+      "away_goals": 1,
+      "played": true
+    },
+    {
+      "id": "c40368871ea145d9bfb63bc24fe7dd5c",
+      "home": "e7ec6fb0fa9f4a0590ff52b1d9d442a8",
+      "away": "bbd95bf1f0154f36895499bcf7de00d6",
+      "home_name": "Boca Juniors",
+      "away_name": "Racing Club",
+      "round": 1,
+      "home_goals": null,
+      "away_goals": null,
+      "played": false
+    },
+    {
+      "id": "fc82213b246248bfbbe238e06f6d759f",
+      "home": "bc8918c953d44fe5b0afcad6f53404f6",
+      "away": "bbd95bf1f0154f36895499bcf7de00d6",
+      "home_name": "River Plate",
+      "away_name": "Racing Club",
+      "round": 2,
+      "home_goals": null,
+      "away_goals": null,
+      "played": false
+    },
+    {
+      "id": "86011522c13f44a888d19a67c2b85ca3",
+      "home": "388420ef9fc2469d9eb19692e77849c2",
+      "away": "e7ec6fb0fa9f4a0590ff52b1d9d442a8",
+      "home_name": "Estudiantes de la Plata",
+      "away_name": "Boca Juniors",
+      "round": 2,
+      "home_goals": null,
+      "away_goals": null,
+      "played": false
+    },
+    {
+      "id": "cf09e44603854d70afa999ab3960b37b",
+      "home": "bc8918c953d44fe5b0afcad6f53404f6",
+      "away": "e7ec6fb0fa9f4a0590ff52b1d9d442a8",
+      "home_name": "River Plate",
+      "away_name": "Boca Juniors",
+      "round": 3,
+      "home_goals": null,
+      "away_goals": null,
+      "played": false
+    },
+    {
+      "id": "a91706045c6e4258a9cfd4f64ca898d8",
+      "home": "bbd95bf1f0154f36895499bcf7de00d6",
+      "away": "388420ef9fc2469d9eb19692e77849c2",
+      "home_name": "Racing Club",
+      "away_name": "Estudiantes de la Plata",
+      "round": 3,
+      "home_goals": null,
+      "away_goals": null,
+      "played": false
+    }
+  ]
+}
